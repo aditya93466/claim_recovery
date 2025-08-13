@@ -1,0 +1,5 @@
+Total unique claims processed: 120
+Approved: 77
+Rejected: 19
+Suspicious detected: 0
+Total paid: 8896237
